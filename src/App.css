@@ -1,0 +1,70 @@
+
+
+/* ── FOOTER ── */
+.footer {
+  background:rgba(0, 0, 0, 0.884);
+  padding: 36px 48px;
+  margin-top: 40px;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-logo svg {
+  width: 22px;
+  height: 22px;
+}
+
+.footer-logo span {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.footer-copy {
+  color: rgba(255,255,255,.55);
+  font-size: .82rem;
+}
+
+.footer-links {
+  display: flex;
+  gap: 24px;
+}
+
+.footer-links a {
+  color: rgba(255,255,255,.6);
+  font-size: .82rem;
+  font-weight: 500;
+  transition: color .2s;
+}
+
+.footer-links a:hover { color: #fff; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  .navbar { padding: 0 20px; }
+  .hero { padding: 56px 20px 64px; }
+  .hero h1 { font-size: 1.9rem; }
+  .products { padding: 48px 20px; }
+  .products-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; }
+  .footer { padding: 28px 20px; }
+}
+
+@media (max-width: 480px) {
+  .products-grid { grid-template-columns: 1fr; }
+  .shape-1 { width: 200px; height: 200px; }
+  .shape-2, .shape-3 { display: none; }
+}
